@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>pokemon2.0</title>
+        <script src="pokepon.js"></script>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <section id="elegir-mascota">
+            <h1 class="titulo">Pokemon 2.0</h1>
+
+            <h2 class="subtitulo">Elige tu mascota:</h2>
+
+            <div class="tarjetas">
+                <label class="tarjeta-mascota" for="hipodoge">
+                    <p>Hipodoge</p>
+                    <img src="./assets/agua-removebg-preview.png" alt="Hipodoge">
+                </label>
+                <input type="radio" name="mascota" id="hipodoge">   
+                
+
+                <label class="tarjeta-mascota" for="capipepo">
+                    <p>Capipepo</p>
+                    <img src="./assets/planta-removebg-preview.png" alt="Capipepo">
+                </label>
+                <input type="radio" name="mascota" id="capipepo">                
+                
+                <label class="tarjeta-mascota" for="ratigueya">
+                    <p>Ratigueya</p>
+                    <img src="./assets/fuego-removebg-preview.png" alt="Ratigueya">
+                </label>
+                <input type="radio" name="mascota" id="ratigueya">
+            </div>
+
+            <button id="boton-mascota">Seleccionar</button> 
+
+        </section>
+
+        <section id="elegir-ataque">
+            <h1 class="titulo">Pokemon 2.0</h1>
+
+            <h2 class="subtitulo">Elige tu ataque:</h2>
+        
+            <div class="botones-ataque">
+                <button id="boton-fuego" class="boton-ataque"> Fuego</button>
+                <button id="boton-agua" class="boton-ataque"> Agua</button>
+                <button id="boton-tierra" class="boton-ataque"> Tierra</button>
+            </div>
+
+
+            <div id="mensajes">
+                <p id="resultado">Ojala ganes</p>
+
+                <section id="reiniciar">
+                <button id="boton-reiniciar">Reiniciar</button>
+                </section>  
+            
+            </div>
+
+            <div>
+
+                <div id="ataques-del-jugador"></div>
+                <div id="ataques-del-enemigo"></div>
+                <p>Tu mascota <span id="mascota-jugador"></span> tiene <span id="vidas-jugador">3</span> vidas</p>
+                <p>La mascota <span id="mascota-enemigo"></span> del enemigo tiene <span id="vidas-enemigo">3</span> vidas</p>
+
+            </div>
+        </section>               
+    </body>
+</html>

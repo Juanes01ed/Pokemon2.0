@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap');
+
+body{
+    background-color: #3c757a;
+    font-family: "Cause", cursive;
+    font-size: 20px;
+}
+
+
+#elegir-mascota {
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.titulo {
+    display: flex;
+    justify-content: center;
+    color: rgb(200, 200, 200);
+    width: 400px;
+    height: 55px;
+    font-size: 64px;
+}
+
+
+.subtitulo {
+    color: rgb(200, 200, 200);
+    font-size: 32px;
+}
+
+
+.tarjetas {
+    display: flex;
+    gap: 10px;
+}
+
+.tarjetas img{
+    display: flex;
+}
+
+.tarjeta-mascota {
+    display: flex;
+    justify-content: center;
+    width: 325px;
+    height: 200px;
+    padding: 5px;
+    margin: 10px;
+    border: 3px solid #7EBDC3;
+    box-sizing: border-box;
+    background: #c7f6fc;
+    border-radius: 20px;
+    color: rgb(19, 29, 34);
+}
+
+
+input[type="radio"] {
+    display: none;
+}
+
+
+#boton-mascota {
+    display: flex;
+    justify-content: center;
+    width: 300px;
+    height: 45px;
+    margin: 10px 0px 0px 0px;
+    padding: 8px;
+    border: 3px solid #c7f6fc;
+    box-sizing: border-box;
+    background: #3c757a;
+    font-family: "Cause", cursive;
+    border-radius: 20px;
+    font-size: 20px;
+    color: rgb(243, 243, 243);
+}
+
+#elegir-ataque {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.boton-ataque {
+    border: 3px solid #c7f6fc;
+    box-sizing: border-box;
+    background: #3c757a;
+    font-family: "Cause", cursive;
+    border-radius: 20px;
+    font-size: 20px;
+    color: rgb(243, 243, 243);
+    width: 100px;
+    height: 40px;
+}
+
+#boton-reiniciar {
+border: none;
+background: #8ACBD0;
+
+}
+
+#mensajes {
+    display: flex;
+    background: #8ACBD0;
+    border: 3px solid #c7f6fc;
+    margin-top: 20px;
+    width: 250px;
+    height: 70px;
+    padding: 15px;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
